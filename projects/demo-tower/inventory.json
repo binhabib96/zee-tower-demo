@@ -1,0 +1,338 @@
+{
+ "projectId": "demo-tower",
+ "updatedAt": "2026-12-12T11:30:44.917Z",
+ "statuses": [
+  {
+   "key": "available",
+   "label": {
+    "ar": "متاح",
+    "en": "Available"
+   },
+   "color": "#3fb37f",
+   "clickable": true,
+   "countsAsAvailable": true
+  },
+  {
+   "key": "reserved",
+   "label": {
+    "ar": "محجوز",
+    "en": "Reserved"
+   },
+   "color": "#e3a83b",
+   "clickable": true,
+   "countsAsAvailable": false
+  },
+  {
+   "key": "sold",
+   "label": {
+    "ar": "مباع",
+    "en": "Sold"
+   },
+   "color": "#c75450",
+   "clickable": false,
+   "countsAsAvailable": false
+  }
+ ],
+ "units": [
+  {
+   "nodeId": "shop-05",
+   "status": "available",
+   "price": 53000,
+   "priceMode": "exact",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "shop-06",
+   "status": "reserved",
+   "price": 53000,
+   "priceMode": "exact",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "shop-07",
+   "status": "available",
+   "price": 52500,
+   "priceMode": "exact",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "shop-08",
+   "status": "sold",
+   "price": 53000,
+   "priceMode": "exact",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "shop-09",
+   "status": "available",
+   "price": 56500,
+   "priceMode": "exact",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "shop-10",
+   "status": "reserved",
+   "price": 56000,
+   "priceMode": "exact",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "office-01",
+   "status": "available",
+   "price": null,
+   "priceMode": "onRequest",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "office-02",
+   "status": "available",
+   "price": null,
+   "priceMode": "onRequest",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-2-01",
+   "status": "available",
+   "price": 33000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-2-02",
+   "status": "available",
+   "price": 39500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-2-03",
+   "status": "reserved",
+   "price": 41000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-2-04",
+   "status": "available",
+   "price": 48000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-3-01",
+   "status": "available",
+   "price": 34000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-3-02",
+   "status": "reserved",
+   "price": 41500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-3-03",
+   "status": "sold",
+   "price": 41500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-3-04",
+   "status": "available",
+   "price": 49000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-4-01",
+   "status": "available",
+   "price": 34500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-4-02",
+   "status": "reserved",
+   "price": 41000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-4-03",
+   "status": "available",
+   "price": 41500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-4-04",
+   "status": "available",
+   "price": 49000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-5-01",
+   "status": "available",
+   "price": 35500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-5-02",
+   "status": "sold",
+   "price": 42500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-5-03",
+   "status": "sold",
+   "price": 42000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-5-04",
+   "status": "sold",
+   "price": 49500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-6-01",
+   "status": "sold",
+   "price": 36000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-6-02",
+   "status": "sold",
+   "price": 43000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "road-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-6-03",
+   "status": "available",
+   "price": 43500,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  },
+  {
+   "nodeId": "unit-6-04",
+   "status": "available",
+   "price": 51000,
+   "priceMode": "exact",
+   "paymentPlanId": "plan-30m",
+   "viewTags": [
+    "sea-view"
+   ],
+   "isPlaceholder": true
+  }
+ ]
+}

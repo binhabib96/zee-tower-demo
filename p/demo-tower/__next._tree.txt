@@ -1,0 +1,8 @@
+:HL["/demo-tower/_next/static/chunks/13rmaeeenj0wm.css","style"]
+:HL["/demo-tower/projects/demo-tower/config.json","fetch",{"crossOrigin":""}]
+:HL["/demo-tower/projects/demo-tower/media/stills/building.avif","image",{"type":"image/avif","media":"(orientation: landscape)"}]
+:HL["/demo-tower/projects/demo-tower/media/stills/building-portrait.avif","image",{"type":"image/avif","media":"(orientation: portrait)"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"demo-tower","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"p","h":262240,"c":"$Q2"}]]
+0:{"b":"hvolxlJbQzJp0hHvESJb1","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive 3D Real Estate Websites · Oman</title>
+<meta name="description" content="Interactive 3D sales websites for Omani real-estate developers and brokers: building, floor, unit and room views with live availability, OMR payment plans and WhatsApp leads.">
+<style>
+  :root{--ink:#1d2430;--muted:#5d6675;--bg:#f7f4ef;--card:#fff;--line:#e6e0d6;--accent:#b0773a;--accent-d:#8c5b28;--dark:#141a24;
+    --av:#2e9d5b;--re:#d99a2b;--so:#c2463d;--r:14px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  [lang=en] body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* language: show only the active language */
+  html[lang=ar] [data-l=en], html[lang=en] [data-l=ar]{display:none!important}
+  header{position:sticky;top:0;z-index:5;background:rgba(20,26,36,.92);backdrop-filter:blur(8px);color:#fff}
+  header .wrap{display:flex;align-items:center;gap:16px;height:60px}
+  .brand{font-weight:700;letter-spacing:.2px;display:flex;align-items:center;gap:10px;text-decoration:none}
+  .logo{width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,var(--accent),#e2b47a);display:grid;place-items:center;font-size:15px;color:var(--dark)}
+  nav{margin-inline-start:auto;display:flex;gap:18px;font-size:14px}
+  nav a{text-decoration:none;opacity:.85}
+  nav a:hover{opacity:1}
+  .lang{border:1px solid rgba(255,255,255,.35);background:none;color:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+  @media (max-width:760px){nav{display:none}.lang{margin-inline-start:auto}}
+  .hero{position:relative;color:#fff;background:var(--dark);overflow:hidden}
+  .hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+  .hero .wrap{position:relative;padding:110px 20px 90px}
+  .eyebrow{display:inline-block;font-size:13px;letter-spacing:.5px;background:rgba(255,255,255,.14);padding:5px 12px;border-radius:999px}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.15;margin:18px 0 14px;max-width:760px}
+  .lead{font-size:clamp(16px,2vw,19px);max-width:640px;opacity:.92;margin:0 0 28px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.primary:hover{background:var(--accent-d)}
+  .btn.ghost{border:1px solid rgba(255,255,255,.55);color:#fff}
+  section{padding:72px 0}
+  h2{font-size:clamp(24px,3.2vw,34px);margin:0 0 10px;line-height:1.25}
+  .sub{color:var(--muted);max-width:700px;margin:0 0 34px}
+  .grid{display:grid;gap:18px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .card h3{margin:6px 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .ic{font-size:24px}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media (max-width:860px){.flow{grid-template-columns:repeat(2,1fr)}}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .step img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd}
+  .step div{padding:12px 14px}
+  .step b{display:block}
+  .step span{color:var(--muted);font-size:14px}
+  .num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;margin-inline-end:6px}
+  .dots{display:flex;gap:14px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--muted)}
+  .dots i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:6px;vertical-align:-1px}
+  .dark{background:var(--dark);color:#fff}
+  .dark .sub{color:#b8c0cc}
+  .stat{border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:22px}
+  .stat strong{display:block;font-size:clamp(28px,4vw,40px);color:#e2b47a;line-height:1.1}
+  .stat p{margin:8px 0 0;color:#d2d8e0;font-size:15px}
+  .stat small{display:block;margin-top:8px;color:#8b95a3;font-size:12px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);font-size:15px}
+  th,td{padding:13px 16px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#efe9df;font-size:14px}
+  tr:last-child td{border-bottom:0}
+  .tbl{overflow-x:auto}
+  .who li{margin-bottom:10px}
+  .who{padding-inline-start:20px;margin:0}
+  .cta{text-align:center}
+  .cta .btns{justify-content:center}
+  .cta .sub{margin-inline:auto}
+  footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+  footer ol{padding-inline-start:18px;margin:8px 0 0}
+  footer a{word-break:break-all}
+  .note{font-size:13px;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="logo">◆</span>
+      <span data-l="ar">منصة العقارات التفاعلية</span><span data-l="en">Interactive Real Estate</span></a>
+    <nav>
+      <a href="#benefits"><span data-l="ar">المزايا</span><span data-l="en">Benefits</span></a>
+      <a href="#how"><span data-l="ar">كيف تعمل</span><span data-l="en">How it works</span></a>
+      <a href="#oman"><span data-l="ar">لماذا عُمان الآن</span><span data-l="en">Why Oman now</span></a>
+      <a href="#features"><span data-l="ar">الخصائص</span><span data-l="en">Features</span></a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">English</button>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <picture>
+    <source media="(max-width:700px)" srcset="projects/demo-tower/media/stills/building-portrait.night.jpg">
+    <img src="projects/demo-tower/media/stills/building.night.jpg" alt="">
+  </picture>
+  <div class="wrap">
+    <span class="eyebrow"><span data-l="ar">للمطورين والوسطاء العقاريين في سلطنة عُمان</span><span data-l="en">For real-estate developers and brokers in Oman</span></span>
+    <h1><span data-l="ar">موقع تفاعلي ثلاثي الأبعاد يبيع مشروعك قبل أن يُبنى</span><span data-l="en">An interactive 3D website that sells your project before it is built</span></h1>
+    <p class="lead"><span data-l="ar">يختار المشتري الطابق والوحدة من صورة واقعية للمبنى، ويرى التوفر والسعر وخطة الدفع بالريال العُماني لحظيًا، ثم يتواصل معك عبر واتساب بلمسة واحدة. رابط واحد يعمل على أي هاتف، بالعربية والإنجليزية.</span><span data-l="en">Buyers pick a floor and a unit on a photoreal view of your building, see live availability, price and the OMR payment plan, and reach you on WhatsApp in one tap. One link, any phone, Arabic and English.</span></p>
+    <div class="btns">
+      <a class="btn primary" href="p/demo-tower/"><span data-l="ar">جرّب مشروعًا تجريبيًا مباشرًا</span><span data-l="en">Try a live sample project</span></a>
+      <a class="btn ghost" href="#benefits"><span data-l="ar">ماذا تستفيد شركتك</span><span data-l="en">What your company gains</span></a>
+    </div>
+  </div>
+</div>
+
+<section id="benefits">
+  <div class="wrap">
+    <h2><span data-l="ar">ماذا تستفيد شركتك العقارية</span><span data-l="en">What your real-estate company gains</span></h2>
+    <p class="sub"><span data-l="ar">صُممت المنصة لطريقة البيع في السوق العُماني: البيع على الخارطة، والمشترين من دول الخليج والخارج، والمتابعة عبر واتساب.</span><span data-l="en">Built around how property is sold in Oman: off-plan launches, GCC and overseas buyers, and follow-up on WhatsApp.</span></p>
+    <div class="grid g3">
+      <div class="card"><div class="ic">🏢</div>
+        <h3><span data-l="ar">ثقة أكبر في البيع على الخارطة</span><span data-l="en">More trust in off-plan</span></h3>
+        <p><span data-l="ar">يرى المشتري وحدته بالضبط: الطابق والإطلالة والغرف والإضاءة نهارًا وليلًا، بدل صورة عامة للمبنى في كتيّب.</span><span data-l="en">Buyers see their exact unit, its floor, view, rooms and day and night light, not a single brochure render of the whole building.</span></p></div>
+      <div class="card"><div class="ic">🌍</div>
+        <h3><span data-l="ar">الوصول لمشترين لا يستطيعون الزيارة</span><span data-l="en">Reach buyers who can't visit</span></h3>
+        <p><span data-l="ar">المشتري في دبي أو الرياض أو لندن يختار وحدته من هاتفه. يرسل الوسيط رابط وحدة محددة عبر واتساب.</span><span data-l="en">A buyer in Dubai, Riyadh or London chooses a unit from their phone. Brokers send a link to one specific unit on WhatsApp.</span></p></div>
+      <div class="card"><div class="ic">🟢</div>
+        <h3><span data-l="ar">مخزون دقيق ومحدّث دائمًا</span><span data-l="en">Inventory that is always right</span></h3>
+        <p><span data-l="ar">غيّر السعر أو الحالة من لوحة التحكم فيتحدث لون الوحدة على كل الشاشات خلال ثوانٍ. لا قوائم أسعار قديمة ولا بيع مزدوج.</span><span data-l="en">Change a price or status in the admin and the unit re-colours on every screen within seconds. No stale price lists, no double-selling.</span></p></div>
+      <div class="card"><div class="ic">💬</div>
+        <h3><span data-l="ar">عملاء محتملون أكثر ومتابعة أسرع</span><span data-l="en">More leads, faster follow-up</span></h3>
+        <p><span data-l="ar">اتصال وواتساب وحجز زيارة من كل وحدة. يصلك كل طلب ومعه الوحدة التي جاء منها، في قائمة واحدة.</span><span data-l="en">Call, WhatsApp and book-a-visit on every unit. Every enquiry arrives with the unit it came from, in one list.</span></p></div>
+      <div class="card"><div class="ic">📈</div>
+        <h3><span data-l="ar">قرارات تسعير مبنية على بيانات</span><span data-l="en">Pricing based on data</span></h3>
+        <p><span data-l="ar">اعرف أكثر الطوابق والوحدات مشاهدة ونسبة التحويل لكل حملة، دون ملفات تعريف ارتباط.</span><span data-l="en">See the most viewed floors and units and the lead rate of each campaign, without cookies.</span></p></div>
+      <div class="card"><div class="ic">♻️</div>
+        <h3><span data-l="ar">تسويق لا يتقادم</span><span data-l="en">Marketing that never goes stale</span></h3>
+        <p><span data-l="ar">الصور تُنتج مرة واحدة، والأسعار والنصوص من البيانات. الرابط نفسه يعمل في إنستغرام والبوابات العقارية ورمز QR في المعرض وشاشة مركز المبيعات.</span><span data-l="en">Renders are made once; prices and text come from data. The same link works on Instagram, portals, an expo QR code and the sales-centre screen.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <h2><span data-l="ar">كيف تعمل</span><span data-l="en">How it works</span></h2>
+    <p class="sub"><span data-l="ar">أربع خطوات من المبنى إلى الغرفة، بانتقالات سينمائية.</span><span data-l="en">Four steps from the building to the room, with cinematic transitions.</span></p>
+    <div class="flow">
+      <div class="step"><img loading="lazy" src="projects/demo-tower/media/stills/building.jpg" alt="">
+        <div><b><span class="num">1</span><span data-l="ar">المبنى</span><span data-l="en">Building</span></b>
+        <span><span data-l="ar">مرّر أو المس أي طابق لترى الوحدات المتاحة والسعر الابتدائي.</span><span data-l="en">Hover or tap a floor to see available units and the from-price.</span></span></div></div>
+      <div class="step"><img loading="lazy" src="projects/demo-tower/media/stills/floor-3.jpg" alt="">
+        <div><b><span class="num">2</span><span data-l="ar">الطابق</span><span data-l="en">Floor</span></b>
+        <span><span data-l="ar">كل وحدة ملوّنة حسب حالتها: متاحة، محجوزة، مباعة.</span><span data-l="en">Every unit coloured by status: available, reserved, sold.</span></span></div></div>
+      <div class="step"><img loading="lazy" src="projects/demo-tower/media/stills/unit-2bhk-92.jpg" alt="">
+        <div><b><span class="num">3</span><span data-l="ar">الوحدة</span><span data-l="en">Unit</span></b>
+        <span><span data-l="ar">مقطع ثلاثي الأبعاد، المساحة، الغرف، السعر وخطة الدفع.</span><span data-l="en">3D cutaway, area, rooms, price and payment plan.</span></span></div></div>
+      <div class="step"><img loading="lazy" src="projects/demo-tower/media/stills/room-2bhk-92-living.jpg" alt="">
+        <div><b><span class="num">4</span><span data-l="ar">الغرف</span><span data-l="en">Rooms</span></b>
+        <span><span data-l="ar">صور واقعية لكل غرفة، ثم تواصل مباشرة.</span><span data-l="en">Photoreal room views, then contact in one tap.</span></span></div></div>
+    </div>
+    <div class="dots">
+      <span><i style="background:var(--av)"></i><span data-l="ar">متاحة</span><span data-l="en">Available</span></span>
+      <span><i style="background:var(--re)"></i><span data-l="ar">محجوزة</span><span data-l="en">Reserved</span></span>
+      <span><i style="background:var(--so)"></i><span data-l="ar">مباعة</span><span data-l="en">Sold</span></span>
+    </div>
+    <p class="note"><span data-l="ar">الصور من مشروع تجريبي بمحتوى وبيانات افتراضية.</span><span data-l="en">Images are from a sample project with placeholder content and data.</span></p>
+  </div>
+</section>
+
+<section id="oman" class="dark">
+  <div class="wrap">
+    <h2><span data-l="ar">لماذا عُمان الآن</span><span data-l="en">Why Oman, why now</span></h2>
+    <p class="sub"><span data-l="ar">المبيعات ترتفع، والأنظمة الجديدة تجذب المشترين الأجانب وتنظّم البيع على الخارطة، بينما ما زالت أدوات البيع كتيّبات PDF ورسائل واتساب.</span><span data-l="en">Sales are rising, new rules bring in foreign buyers and regulate off-plan sales, yet most projects are still sold with PDF brochures and WhatsApp messages.</span></p>
+    <div class="grid g3">
+      <div class="stat"><strong>+16%</strong>
+        <p><span data-l="ar">نمو قيمة عقود البيع العقاري في 2025 لتصل إلى 1.27 مليار ر.ع.</span><span data-l="en">Growth in the value of property sales contracts in 2025, to OMR 1.27 billion.</span></p>
+        <small>NCSI via Oman News Agency [1]</small></div>
+      <div class="stat"><strong>+24.6%</strong>
+        <p><span data-l="ar">ارتفاع مؤشر أسعار العقارات السكنية على أساس سنوي في الربع الثاني 2026.</span><span data-l="en">Year-on-year rise in the residential price index, Q2 2026.</span></p>
+        <small>NCSI via Times of Oman [2]</small></div>
+      <div class="stat"><strong>~⅓</strong>
+        <p><span data-l="ar">من الصفقات في مارس 2026 كانت لمشترين من الإمارات (حسب الوسطاء)، مقابل نحو 12% شهريًا في 2025.</span><span data-l="en">of transactions in March 2026 came from UAE buyers (broker-reported), up from about 12% a month in 2025.</span></p>
+        <small>Enterprise MENA+ [3]</small></div>
+    </div>
+    <div class="grid g2" style="margin-top:18px">
+      <div class="stat"><p style="margin:0"><span data-l="ar"><b>قانون التنظيم العقاري (م.س 79/2025)</b> ساري منذ مارس 2026: ترخيص المطورين والوسطاء وحساب ضمان لكل مشروع على الخارطة. يمكن عرض بيانات الترخيص والضمان بجانب كل وحدة.</span><span data-l="en"><b>Real Estate Regulation Law (RD 79/2025)</b>, in force since March 2026: licensed developers and brokers and an escrow account per off-plan project. Licence and escrow details can be shown next to every unit.</span></p><small>[4]</small></div>
+      <div class="stat"><p style="margin:0"><span data-l="ar"><b>إقامة مرتبطة بالتملك:</b> تأشيرة للمالكين دون كفيل (2026)، والإقامة الذهبية لعشر سنوات، والإقامة لمشتري مدينة السلطان هيثم بعد دفع 30%. مشترون يقررون من خارج عُمان.</span><span data-l="en"><b>Residency linked to ownership:</b> sponsor-free owner visas (2026), the 10-year Golden Residency, and residency for Sultan Haitham City buyers after a 30% payment. Buyers who decide from outside Oman.</span></p><small>[3][5]</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2><span data-l="ar">الخصائص</span><span data-l="en">Features</span></h2>
+    <p class="sub"><span data-l="ar">كل ما يحتاجه فريق المبيعات، في موقع واحد ولوحة تحكم واحدة.</span><span data-l="en">Everything a sales team needs, in one website and one admin panel.</span></p>
+    <div class="tbl"><table>
+      <thead><tr><th><span data-l="ar">الخاصية</span><span data-l="en">Feature</span></th><th><span data-l="ar">الفائدة</span><span data-l="en">Why it matters</span></th></tr></thead>
+      <tbody>
+        <tr><td><span data-l="ar">تنقل المبنى ← الطابق ← الوحدة ← الغرفة</span><span data-l="en">Building → floor → unit → room navigation</span></td><td><span data-l="ar">يفهم المشتري ما يشتريه بالضبط</span><span data-l="en">Buyers understand exactly what they are buying</span></td></tr>
+        <tr><td><span data-l="ar">ألوان التوفر المباشرة</span><span data-l="en">Live availability colours</span></td><td><span data-l="ar">تحديث فوري دون إعادة تصوير أو طباعة</span><span data-l="en">Instant updates with no re-rendering or reprinting</span></td></tr>
+        <tr><td><span data-l="ar">صور نهارية وليلية، وخريطة الموقع والمعالم القريبة</span><span data-l="en">Day / night renders, location map with nearby landmarks</span></td><td><span data-l="ar">إحساس بالمكان لا يقدمه الكتيّب</span><span data-l="en">A sense of place a brochure can't give</span></td></tr>
+        <tr><td><span data-l="ar">العربية أولًا مع الإنجليزية (RTL)</span><span data-l="en">Arabic first with English (RTL)</span></td><td><span data-l="ar">للمشتري العُماني والخليجي والمقيم</span><span data-l="en">For Omani, GCC and expatriate buyers</span></td></tr>
+        <tr><td><span data-l="ar">خطط الدفع بالريال العُماني لكل وحدة</span><span data-l="en">OMR payment plans on every unit</span></td><td><span data-l="ar">قسط شهري واضح للوحدة نفسها</span><span data-l="en">A clear monthly figure for that unit</span></td></tr>
+        <tr><td><span data-l="ar">اتصال، واتساب، حجز زيارة</span><span data-l="en">Call, WhatsApp, book a visit</span></td><td><span data-l="ar">كل طلب مرتبط بوحدة، مع تصدير CSV أو ربط بنظام CRM</span><span data-l="en">Every lead tied to a unit, CSV export or CRM webhook</span></td></tr>
+        <tr><td><span data-l="ar">لوحة تحكم للمخزون والأسعار</span><span data-l="en">Admin panel for inventory and prices</span></td><td><span data-l="ar">تعديل جماعي، استيراد CSV، سجل تدقيق، صلاحيات للموظفين</span><span data-l="en">Bulk edits, CSV import, audit log, staff roles</span></td></tr>
+        <tr><td><span data-l="ar">رابط واحد قابل للمشاركة وروابط لوحدات محددة</span><span data-l="en">One shareable link, deep links to units</span></td><td><span data-l="ar">يعمل داخل واتساب وإنستغرام دون تطبيق</span><span data-l="en">Works inside WhatsApp and Instagram, no app needed</span></td></tr>
+        <tr><td><span data-l="ar">مصمم للهاتف أولًا</span><span data-l="en">Mobile-friendly</span></td><td><span data-l="ar">صور عمودية للهاتف، لمس بدل التمرير، تحميل سريع</span><span data-l="en">Portrait views on phones, tap instead of hover, fast loading</span></td></tr>
+        <tr><td><span data-l="ar">هوية شركتك</span><span data-l="en">Your brand</span></td><td><span data-l="ar">شعارك وألوانك ونطاقك الخاص</span><span data-l="en">Your logo, colours and domain</span></td></tr>
+        <tr><td><span data-l="ar">تحليلات تحترم الخصوصية</span><span data-l="en">Privacy-friendly analytics</span></td><td><span data-l="ar">الزيارات والوحدات الأكثر مشاهدة ونسبة التحويل</span><span data-l="en">Visits, most viewed units, lead rate</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap grid g2">
+    <div class="card">
+      <h3><span data-l="ar">لمن صُممت</span><span data-l="en">Who it is for</span></h3>
+      <ul class="who">
+        <li><span data-l="ar"><b>المطورون</b> الذين يطلقون مباني سكنية أو متعددة الاستخدامات على الخارطة في مسقط والمدن الجديدة.</span><span data-l="en"><b>Developers</b> launching off-plan residential or mixed-use buildings in Muscat and the new cities.</span></li>
+        <li><span data-l="ar"><b>مشاريع المجمعات السياحية المتكاملة</b> التي تبيع للمشترين الأجانب.</span><span data-l="en"><b>Integrated Tourism Complex projects</b> selling to foreign buyers.</span></li>
+        <li><span data-l="ar"><b>الوسطاء العقاريون المرخّصون</b> الذين يسوّقون المشاريع نيابة عن المطورين.</span><span data-l="en"><b>Licensed brokers</b> marketing projects on behalf of developers.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3><span data-l="ar">كيف نبدأ</span><span data-l="en">How we start</span></h3>
+      <ul class="who">
+        <li><span data-l="ar">ترسل لنا المخططات أو النموذج ثلاثي الأبعاد وجدول الوحدات.</span><span data-l="en">You send the plans or 3D model and the unit list.</span></li>
+        <li><span data-l="ar">ننتج الصور والانتقالات ونجهّز الموقع بهويتك.</span><span data-l="en">We produce the renders and transitions and set up the site in your brand.</span></li>
+        <li><span data-l="ar">يدير فريقك الأسعار والحالات والطلبات من لوحة التحكم.</span><span data-l="en">Your team manages prices, statuses and leads from the admin.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cta" style="padding-top:20px">
+  <div class="wrap">
+    <h2><span data-l="ar">شاهدها بنفسك على هاتفك</span><span data-l="en">See it for yourself on your phone</span></h2>
+    <p class="sub"><span data-l="ar">افتح المشروع التجريبي، اختر طابقًا ثم وحدة ثم غرفة، وبدّل بين النهار والليل.</span><span data-l="en">Open the sample project, pick a floor, a unit and a room, and switch between day and night.</span></p>
+    <div class="btns"><a class="btn primary" href="p/demo-tower/"><span data-l="ar">افتح المشروع التجريبي</span><span data-l="en">Open the sample project</span></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><span data-l="ar">المصادر</span><span data-l="en">Sources</span></div>
+    <ol dir="ltr">
+      <li><a href="https://omannews.gov.om/topics/en/80/show/127078/">Oman News Agency: transaction value of real estate sales contracts till December 2025</a></li>
+      <li><a href="https://timesofoman.com/article/177120-omans-property-price-index-rises-by-227-in-2026-q2">Times of Oman: Oman's property price index, Q2 2026</a></li>
+      <li><a href="https://enterpriseam.com/menaplus/2026/09/30/a-stack-of-residency-incentives-is-turning-sultan-haitham-city-into-the-gccs-most-accessible-foreign-buyer-real-estate-market/">Enterprise MENA+: residency incentives and Sultan Haitham City (Sep 2026)</a></li>
+      <li><a href="https://webiis08.mondaq.com/land-law-agriculture/1710962/real-estate-regulation-law-in-the-sultanate-of-oman-792025-towards-sustainable-real-estate-governance">Mondaq: Real Estate Regulation Law 79/2025</a></li>
+      <li><a href="https://timesofoman.com/article/173347-oman-amends-foreign-residency-regulations-to-ease-rules-for-property-owners-and-investors">Times of Oman: residency rules for property owners (2026)</a></li>
+    </ol>
+    <p><span data-l="ar">الصور في هذه الصفحة من مشروع تجريبي بمحتوى وبيانات افتراضية. لا تمثل هذه الصفحة استشارة قانونية أو استثمارية.</span><span data-l="en">Images on this page come from a sample project with placeholder content and data. Nothing here is legal or investment advice.</span></p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var root=document.documentElement, btn=document.getElementById('lang');
+    function set(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';btn.textContent=l==='ar'?'English':'العربية';
+      document.title=l==='ar'?'مواقع عقارية تفاعلية ثلاثية الأبعاد · عُمان':'Interactive 3D Real Estate Websites · Oman';
+      try{localStorage.setItem('profile-lang',l)}catch(e){}}
+    var q=new URLSearchParams(location.search).get('l'), s=null;
+    try{s=localStorage.getItem('profile-lang')}catch(e){}
+    set(q==='en'||q==='ar'?q:(s||'ar'));
+    btn.addEventListener('click',function(){set(root.lang==='ar'?'en':'ar')});
+  })();
+</script>
+</body>
+</html>
